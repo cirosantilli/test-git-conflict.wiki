@@ -1,0 +1,1 @@
+2015-08: https://www.reddit.com/r/git/comments/3nqqg4/how_to_create_a_git_merge_conflict/ | http://jonathanmh.com/how-to-create-a-git-merge-conflict/
